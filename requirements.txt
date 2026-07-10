@@ -1,6 +1,26 @@
+# DANTI Voice Agent — Python 3.11+
+
+# Web framework
 fastapi
-uvicorn
-pydantic
-requests
+uvicorn[standard]
+
+# Config / env
 python-dotenv
-openai
+pydantic
+pydantic-settings
+
+# HTTP client
+httpx
+
+# LLM (Groq — llama-3.3-70b / mixtral)
+groq
+
+# Orchestration
+langgraph
+
+# Google Calendar (Service Account)
+google-api-python-client
+google-auth
+
+# Database (Supabase / PostgreSQL)
+supabase
