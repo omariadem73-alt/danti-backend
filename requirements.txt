@@ -24,3 +24,6 @@ google-auth
 
 # Database (Supabase / PostgreSQL)
 supabase
+
+# IANA timezone data (needed on Windows and slim containers)
+tzdata
